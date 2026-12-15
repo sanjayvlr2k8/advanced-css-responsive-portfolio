@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive personal portfolio website.">
+  <title>My Portfolio | Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">P</span> Portfolio<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & OPPORTUNITIES</p>
+        <h1>Hello, I'm <span class="gradient-text">sanjay prabakaran.</span><br> I build for the web.</h1>
+        <p class="hero-description">I'm a Computer Science student passionate about web development, problem-solving, and creating simple digital experiences that make a difference.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Curious mind</span></div>
+          <div><strong>02</strong><span>Always learning</span></div>
+          <div><strong>03</strong><span>Building ideas</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="hero-card">
+          <div class="card-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <div class="code-lines">
+            <p><span class="code-purple">const</span> developer = {</p>
+            <p class="indent"><span class="code-blue">name</span>: <span class="code-green">'sanjay prabakaran'</span>,</p>
+            <p class="indent"><span class="code-blue">role</span>: <span class="code-green">'CSE Student'</span>,</p>
+            <p class="indent"><span class="code-blue">passion</span>: <span class="code-green">'Web Development'</span>,</p>
+            <p class="indent"><span class="code-blue">learning</span>: <span class="code-green">'Every day'</span></p>
+            <p>};</p>
+            <p class="code-call">developer.create();<span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-html"> &lt;/&gt; HTML</div>
+        <div class="floating-chip chip-css">✦ CSS3</div>
+        <div class="floating-chip chip-js">JS</div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>A little about<br><span class="gradient-text">what I do.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="lead">I enjoy turning ideas into clean, useful, and engaging web experiences.</p>
+          <p>I'm currently developing my skills in front-end technologies and programming. I like exploring how websites work, experimenting with layouts, and learning modern ways to build responsive interfaces.</p>
+          <div class="info-grid">
+            <div class="info-item"><span class="info-icon">⌘</span><div><strong>Education</strong><span>Computer Science & Engineering</span></div></div>
+            <div class="info-item"><span class="info-icon">⌁</span><div><strong>Focus</strong><span>Web Development</span></div></div>
+            <div class="info-item"><span class="info-icon">◎</span><div><strong>Approach</strong><span>Learn · Build · Improve</span></div></div>
+            <div class="info-item"><span class="info-icon">↗</span><div><strong>Goal</strong><span>Grow as a developer</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading centered">
+        <p class="eyebrow">02 / MY TOOLKIT</p>
+        <h2>Skills I'm <span class="gradient-text">building.</span></h2>
+        <p class="section-subtitle">A growing set of tools and technologies I use to bring ideas to life.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon orange">&lt;/&gt;</div><h3>HTML5</h3><p>Semantic structure and accessible content.</p><span class="skill-level">FOUNDATION</span></article>
+        <article class="skill-card"><div class="skill-icon blue">✳</div><h3>CSS3</h3><p>Responsive layouts, styling, and animation.</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>Interactive features and programming logic.</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card"><div class="skill-icon green">⌘</div><h3>Python</h3><p>Problem-solving and programming fundamentals.</p><span class="skill-level">FOUNDATION</span></article>
+        <article class="skill-card"><div class="skill-icon purple">▤</div><h3>SQL / DBMS</h3><p>Database concepts, queries, and data design.</p><span class="skill-level">FOUNDATION</span></article>
+        <article class="skill-card"><div class="skill-icon pink">⌥</div><h3>Git & GitHub</h3><p>Version control and project collaboration.</p><span class="skill-level">EXPLORING</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="projects-heading">
+          <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span class="gradient-text">built.</span></h2></div>
+          <p class="projects-note">A few sample projects. Replace these cards with your own completed work before submitting.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-one"><div class="mini-window"><div class="mini-bar"></div><div class="mini-content"><span></span><span></span><span></span><b>Service Hub</b><small>Book. Track. Relax.</small></div></div><span class="visual-label">01 / WEB APP</span></div>
+            <div class="project-info"><div><h3>Electronic Service Hub</h3><p>A sample service booking experience for home appliances, with a focus on clear navigation and organized information.</p></div><span class="project-arrow">↗</span><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DBMS</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-two"><div class="dashboard-art"><div class="dash-sidebar"></div><div class="dash-main"><i></i><i></i><i></i><b></b></div></div><span class="visual-label">02 / UI DESIGN</span></div>
+            <div class="project-info"><div><h3>Personal Dashboard</h3><p>A clean dashboard concept for organizing tasks and tracking progress.</p></div><span class="project-arrow">↗</span><div class="tag-list"><span>CSS Grid</span><span>Flexbox</span><span>UI</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-three"><div class="weather-art"><span>☼</span><b>28°</b><small>GOOD DAY</small><div class="weather-lines"></div></div><span class="visual-label">03 / FRONT END</span></div>
+            <div class="project-info"><div><h3>Weather UI Concept</h3><p>A responsive weather interface concept with simple visual hierarchy.</p></div><span class="project-arrow">↗</span><div class="tag-list"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow">04 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2><p class="contact-copy">I'm open to learning opportunities, collaborations, and conversations about technology.</p></div>
+        <div class="contact-links">
+          <a href="mailto:sanjayvlr2k8@gmail.com"><span>✉</span><div><small>EMAIL ME</small><strong>sanjayvlr2k8@gmail.com</strong></div><b>↗</b></a>
+          <a href="www.linkedin.com/in/sanjay-prabakaran-51070737b" target="_blank" rel="noreferrer"><span>in</span><div><small>CONNECT ON</small><strong>LinkedIn</strong></div><b>↗</b></a>
+          <a href="https://github.com/sanjayvlr2k8" target="_blank" rel="noreferrer"><span>⌘</span><div><small>EXPLORE MY CODE</small><strong>GitHub</strong></div><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">P</span> Portfolio<span class="brand-dot">.</span></a><p>Designed & built with curiosity. © <span id="year"></span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
